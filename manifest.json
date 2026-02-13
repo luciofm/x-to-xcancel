@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "X to xcancel Redirector",
+  "version": "1.0",
+  "description": "Redirects x.com and twitter.com URLs to xcancel.com, stripping query parameters.",
+  "permissions": [
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback"
+  ],
+  "host_permissions": [
+    "*://*.x.com/*",
+    "*://*.twitter.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  },
+  "icons": {
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}

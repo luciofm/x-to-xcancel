@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://xcancel.com\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(?:www\\.|mobile\\.)?x\\.com(/[^?#]*)",
+      "resourceTypes": ["main_frame", "sub_frame"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 2,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "regexSubstitution": "https://xcancel.com\\1"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(?:www\\.|mobile\\.)?twitter\\.com(/[^?#]*)",
+      "resourceTypes": ["main_frame", "sub_frame"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://xcancel.com/"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(?:www\\.|mobile\\.)?x\\.com(?:[?#].*)?$",
+      "resourceTypes": ["main_frame", "sub_frame"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": {
+      "type": "redirect",
+      "redirect": {
+        "url": "https://xcancel.com/"
+      }
+    },
+    "condition": {
+      "regexFilter": "^https?://(?:www\\.|mobile\\.)?twitter\\.com(?:[?#].*)?$",
+      "resourceTypes": ["main_frame", "sub_frame"]
+    }
+  }
+]
